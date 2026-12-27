@@ -14,6 +14,26 @@
    <title>მეთაფლია</title>
    <link rel="stylesheet" href="style.css" />
    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+   <script>
+      tailwind.config = {
+         theme: {
+            extend: {
+               colors: {
+                  chocolate: '#30231F',
+                  cream: '#F7F2EA',
+                  'cream-soft': '#EAE0D5',
+                  taupe: '#B8A99A',
+                  honey: '#D4A338',
+                  'honey-deep': '#CA8A04',
+               },
+               fontFamily: {
+                  serif: ['Playfair Display', 'Georgia', 'serif'],
+                  sans: ['Outfit', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+               },
+            },
+         },
+      };
+   </script>
 
 </head>
 
@@ -23,7 +43,7 @@
          <div class="container mx-auto flex items-center justify-between px-6 py-4">
             <!-- Logo -->
             <div class="flex items-center gap-3">
-                  <img src="icons/metaflia-icon.ico" alt="Metaflia" class="w-8 h-8 object-contain">
+               <img src="icons/metaflia-icon.ico" alt="Metaflia" class="w-9 h-9 object-contain">
                <a href="index.html" class="text-2xl font-bold tracking-tight text-[var(--text-primary)]">მეთაფლია</a>
             </div>
 
@@ -58,7 +78,7 @@
                class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors">პროდუქტები</a>
             <a href="about us.html"
                class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors">ჩვენს
-               შესახებ</a> 
+               შესახებ</a>
             <a href="contact.html"
                class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors">კონტაქტი</a>
             <button onclick="window.location.href='shop now.html'"
@@ -90,10 +110,10 @@
                   <p class="text-[var(--text-secondary)] mt-2">სუფთა, ბუნებრივი და ჯანსაღი.</p>
                </div>
                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                  <div
-                     class="group flex flex-col items-center text-center hover-lift rounded-xl overflow-hidden bg-white shadow-lg">
+                  <div onclick="window.location.href='products.html#honey-section-banner'"
+                     class="cursor-pointer group flex flex-col items-center text-center hover-lift rounded-xl overflow-hidden bg-white shadow-lg">
                      <div class="w-full h-56 hexagon bg-cover bg-center"
-                        style='background-image: url("images/Honey.jpeg");'>
+                        style='background-image: url("images/honey\ banner.jpeg");'>
                      </div>
                      <div class="p-6 flex flex-col items-center flex-grow">
                         <h3 class="text-xl font-bold mb-2">თაფლი</h3>
@@ -102,7 +122,7 @@
                      </div>
                   </div>
                   <div onclick="window.location.href='products/cheo.html'"
-                     class="group flex flex-col items-center text-center hover-lift rounded-xl overflow-hidden bg-white shadow-lg">
+                     class="cursor-pointer group flex flex-col items-center text-center hover-lift rounded-xl overflow-hidden bg-white shadow-lg">
                      <div class="w-full h-56 hexagon bg-cover bg-center"
                         style='background-image: url("images/cheo_cover.png");'>
                      </div>
@@ -123,13 +143,13 @@
                            კანის ახალგაზრდობისა და ჯანმრთელობისთვის.</p>
                      </div>
                   </div>
-                  <div
-                     class="group flex flex-col items-center text-center hover-lift rounded-xl overflow-hidden bg-white shadow-lg">
+                  <div onclick="window.location.href='products/apple_vinager.html'"
+                     class="cursor-pointer group flex flex-col items-center text-center hover-lift rounded-xl overflow-hidden bg-white shadow-lg">
                      <div class="w-full h-56 hexagon bg-cover bg-center"
-                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsOp8Im1rKNiHP5QgafazqwK1GcpA7f4eUCHrvJV6i7DWWBqCEsq6TDBSdwaGdcbbcqeRLKaOXuEvUrmKBaVg_mKlOyUGIPoV6zIUKetwRB4EmaGifjgQLYHrRnOFWQYm1SWxjbIEyd_SqNTQ63X3c0TJFR21yi8xfUc8Vn0szZRMhv8WNDKX34-NqpnclASROkEE3bHWf2q3D6p0SNE7QwrerR00DbXNRODXRdi___Ruel92zumdFhAGVoNwnW_rPOJmFMJF7TWA");'>
+                        style='background-image: url("images/apple_vinager3.jpeg");'>
                      </div>
                      <div class="p-6 flex flex-col items-center flex-grow">
-                        <h3 class="text-xl font-bold mb-2">ბუნებრივი კანის მოვლა</h3>
+                        <h3 class="text-xl font-bold mb-2">ვაშლის ძმარი</h3>
                         <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">მოძებნილია ნაზი, ეფექტური კანის
                            მოვლა, გაჯერებული თაფლის სარგებელით.</p>
                      </div>
@@ -141,42 +161,234 @@
             </div>
          </section>
       </main>
-      <footer class="bg-white">
-         <div class="container mx-auto px-6 py-12">
-            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-8">
-               <div class="flex flex-col gap-2">
-                  <h3 class="text-lg font-bold">მეთაფლია</h3>
-                  <p class="text-sm text-[var(--text-secondary)]">© 2026 მეთაფლია. ყველა უფლება დაცულია.</p>
-               </div>
-               <div class="flex gap-8">
-                  <a class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors"
-                     href="Privacy Policy.txt" target="_blank">კონფიდენციალურობის პოლიტიკა</a>
-                  <a class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors"
-                     href="#">მომსახურების პირობები</a>
-                  <a class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors"
-                     href="contact.html">კონტაქტი</a>
-               </div>
-               <div class="flex gap-4">
-                  <a class="text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors" href="#">
-                  </a>
-               </div>
-            </div>
-         </div>
 
+      <footer aria-label="Site Footer" class="relative bg-chocolate text-cream overflow-hidden">
+
+         <div class="max-w-5xl mx-auto px-6 sm:px-8 pt-8 pb-5">
+
+            <!-- TOP: BRAND -->
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-cream/15">
+
+               <div>
+                  <a aria-label="Metaflia Home" href="index.html"
+                     class="inline-flex items-center gap-2 text-honey mb-2 group">
+                     <img src="icons/header icon.png" alt="Metaflia"
+                        class="w-8 h-8 object-contain transition-transform duration-300 group-hover:rotate-6">
+                     <span class="text-xs uppercase tracking-[0.22em] text-cream-soft font-medium">
+                        მეთაფლია
+                     </span>
+                  </a>
+
+                  <h2 class="font-serif text-2xl sm:text-3xl font-medium tracking-tight text-cream leading-tight">
+                     თაფლი და მეტი
+                  </h2>
+               </div>
+
+               <p class="text-sm text-taupe leading-relaxed max-w-sm sm:text-right">
+                  კომპანია მეთაფლია უკვე მრავალი წელია თქვენი ჯანმრთელობის სადარაჯოზეა.
+               </p>
+            </div>
+
+
+            <!-- MAIN: THREE COLUMNS -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 py-6">
+
+               <!-- NAVIGATION -->
+               <div>
+                  <h3 class="text-[11px] uppercase tracking-[0.2em] text-honey font-medium mb-4">
+                     აღმოაჩინე
+                  </h3>
+
+                  <ul class="space-y-2">
+                     <li>
+                        <a href="index.html"
+                           class="text-sm text-cream-soft hover:text-honey hover:translate-x-1 inline-block transition-all duration-200">
+                           მთავარი
+                        </a>
+                     </li>
+                     <li>
+                        <a href="products.html"
+                           class="text-sm text-cream-soft hover:text-honey hover:translate-x-1 inline-block transition-all duration-200">
+                           პროდუქტები
+                        </a>
+                     </li>
+                     <li>
+                        <a href="about.html"
+                           class="text-sm text-cream-soft hover:text-honey hover:translate-x-1 inline-block transition-all duration-200">
+                           ჩვენს შესახებ
+                        </a>
+                     </li>
+                     <li>
+                        <a href="contact.html"
+                           class="text-sm text-cream-soft hover:text-honey hover:translate-x-1 inline-block transition-all duration-200">
+                           კონტაქტი
+                        </a>
+                     </li>
+                  </ul>
+               </div>
+
+
+               <!-- CONTACT -->
+               <div>
+                  <h3 class="text-[11px] uppercase tracking-[0.2em] text-honey font-medium mb-4">
+                     დაგვიკავშირდით
+                  </h3>
+
+                  <ul class="space-y-3 text-sm text-cream-soft">
+
+                     <li class="flex items-center gap-3">
+                        <svg class="w-4 h-4 text-honey/70 shrink-0" fill="none" viewBox="0 0 24 24"
+                           stroke="currentColor" stroke-width="1.5">
+                           <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M3 8l9 6 9-6M5 5h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z" />
+                        </svg>
+                        <a href="mailto:metaflia8@gmail.com" class="hover:text-honey transition-colors">
+                           metaflia8@gmail.com
+                        </a>
+                     </li>
+
+                     <li class="flex items-center gap-3">
+                        <svg class="w-4 h-4 text-honey/70 shrink-0" fill="none" viewBox="0 0 24 24"
+                           stroke="currentColor" stroke-width="1.5">
+                           <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.5 4.5a1 1 0 01-.5 1.2l-2.1 1.05a11 11 0 005.44 5.44l1.05-2.1a1 1 0 011.2-.5l4.5 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V5z" />
+                        </svg>
+                        <a href="tel:+995595251221" class="hover:text-honey transition-colors">
+                           +995 595 25 12 21
+                        </a>
+                     </li>
+
+                     <li class="flex items-start gap-3">
+                        <svg class="w-4 h-4 text-honey/70 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24"
+                           stroke="currentColor" stroke-width="1.5">
+                           <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M12 21s8-5.5 8-12a8 8 0 10-16 0c0 6.5 8 12 8 12z" />
+                           <circle cx="12" cy="9" r="2.5" />
+                        </svg>
+                        <a href="https://www.google.com/maps/place/%E1%83%9B%E1%83%94%E1%83%97%E1%83%90%E1%83%A4%E1%83%9A%E1%83%98%E1%83%90/@41.724861,44.773594"
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-taupe hover:text-honey transition-colors">
+                           თბილისი, იოსებიძის N47
+                        </a>
+                     </li>
+
+                  </ul>
+
+                  <!-- SOCIAL -->
+                  <div class="flex items-center gap-3 mt-5">
+
+                     <a aria-label="Instagram" href="https://www.instagram.com/metaflia.l.t.d/" target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-full border border-cream/15 flex items-center justify-center text-taupe hover:text-chocolate hover:bg-honey hover:border-honey transition-all duration-300">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                           <path
+                              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4z" />
+                        </svg>
+                     </a>
+
+                     <a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=100063583172519"
+                        target="_blank" rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-full border border-cream/15 flex items-center justify-center text-taupe hover:text-chocolate hover:bg-honey hover:border-honey transition-all duration-300">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                           <path
+                              d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+                        </svg>
+                     </a>
+
+                  </div>
+               </div>
+
+
+               <!-- BRAND MESSAGE -->
+               <div class="sm:pl-5 sm:border-l sm:border-cream/10">
+
+                  <h3 class="text-[11px] uppercase tracking-[0.2em] text-honey font-medium mb-4">
+                     სამუშაო საათები
+                  </h3>
+
+                  <p class="font-serif text-l leading-relaxed text-cream">
+                     ორშაბათი - პარასკევი: 10:00 - 19:00 <br>
+                     შაბათი: 11:00 - 18:00 <br>
+                     კვირა: დახურული
+                  </p>
+
+                  <div class="flex items-center gap-2 mt-4">
+                     <div class="w-8 h-px bg-honey/70"></div>
+                     <div class="w-1.5 h-1.5 rotate-45 bg-honey"></div>
+                     <div class="w-8 h-px bg-honey/70"></div>
+                  </div>
+
+               </div>
+
+            </div>
+
+
+            <!-- BOTTOM -->
+            <div class="pt-4 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-3">
+
+               <p class="text-xs text-taupe">
+                  © 2026 მეთაფლია. ყველა უფლება დაცულია.
+               </p>
+
+               <div class="flex items-center gap-5 text-xs text-taupe">
+                  <a href="Privacy Policy.txt" class="hover:text-honey transition-colors">უსაფრთო პოლიტიკა</a>
+                  <a href="Terms of Service.txt" class="hover:text-honey transition-colors">მომსახულების პირობები</a>
+               </div>
+
+               <!-- HONEYCOMB -->
+               <svg aria-hidden="true" class="w-8 h-7 text-honey/50" fill="none" viewBox="0 0 64 48"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 6L26 10.6V19.8L18 24.4L10 19.8V10.6L18 6Z" stroke="currentColor" stroke-width="1.2" />
+                  <path d="M34 6L42 10.6V19.8L34 24.4L26 19.8V10.6L34 6Z" stroke="currentColor" stroke-width="1.2" />
+                  <path d="M26 19.8L34 24.4V33.6L26 38.2L18 33.6V24.4L26 19.8Z" stroke="currentColor"
+                     stroke-width="1.2" />
+                  <path d="M42 19.8L50 24.4V33.6L42 38.2L34 33.6V24.4L42 19.8Z" stroke="currentColor"
+                     stroke-width="1.2" />
+               </svg>
+
+            </div>
+
+         </div>
       </footer>
+
+      <script>
+         (function () {
+            const form = document.getElementById('hf-newsletter-form');
+            const emailInput = document.getElementById('hf-newsletter-email');
+            const feedback = document.getElementById('hf-form-feedback');
+
+            if (form) {
+               form.addEventListener('submit', function (e) {
+                  e.preventDefault();
+                  const email = emailInput.value.trim();
+                  if (!email) return;
+
+                  feedback.textContent = 'Thank you for subscribing to our seasonal harvest updates.';
+                  feedback.classList.remove('opacity-0');
+                  feedback.classList.add('opacity-100');
+                  emailInput.value = '';
+
+                  setTimeout(function () {
+                     feedback.classList.remove('opacity-100');
+                     feedback.classList.add('opacity-0');
+                  }, 5000);
+               });
+            }
+         })();
+      </script>
    </div>
    <script>
-  document.addEventListener("DOMContentLoaded", function() {
-    const btn = document.getElementById("mobile-menu-btn");
-    const menu = document.getElementById("mobile-menu");
+      document.addEventListener("DOMContentLoaded", function () {
+         const btn = document.getElementById("mobile-menu-btn");
+         const menu = document.getElementById("mobile-menu");
 
-    if (btn && menu) {
-      btn.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
+         if (btn && menu) {
+            btn.addEventListener("click", () => {
+               menu.classList.toggle("hidden");
+            });
+         }
       });
-    }
-  });
-</script>
+   </script>
 </body>
 
 </html>

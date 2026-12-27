@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 :root {
   --primary-color: #f2b90d;
   --secondary-color: #ffde7a;
@@ -175,3 +179,22 @@ footer a:hover {
 .custom-button:hover {
   background-color: rgba(242, 185, 13, 0.9); /* ფერი 90% გამჭვირვალობით */
 }
+
+footer {
+    position: relative;
+}
+
+footer::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(
+        to bottom,
+        #fdfaf4 0%,
+        #302019 100%
+    );
+    pointer-events: none;
+} 
